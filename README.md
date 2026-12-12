@@ -57,7 +57,7 @@ E_Commerce/
 
 ---
 
-## Prerequisites & Environment Variables
+## Prerequisites
 
 - **Node.js** `v20+` (verified on `v24.19.0`)
 - **PostgreSQL** `15+` (either an existing PostgreSQL instance, or the built-in local PostgreSQL runner `npm run db:local` inside `backend/`)
