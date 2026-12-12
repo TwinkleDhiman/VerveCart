@@ -1,6 +1,6 @@
 # VerveCart — Full-Stack E-Commerce Web Application
 
-A production-quality, full-stack e-commerce platform built with **React, TypeScript, Tailwind CSS, Node.js, Express, Prisma ORM, and PostgreSQL**. Designed with a bright, welcoming, white-background storefront and vibrant Coral (`#FF6B5E`), Teal (`#20B2AA`), Sky Blue (`#4DA8DA`), Warm Yellow (`#FFC857`), and Soft Green (`#78C6A3`) accents.
+A production-quality, full-stack e-commerce platform built with **React, TypeScript, Tailwind CSS, Node.js, Express, Prisma ORM, and PostgreSQL**. 
 
 ---
 
@@ -62,23 +62,6 @@ E_Commerce/
 - **Node.js** `v20+` (verified on `v24.19.0`)
 - **PostgreSQL** `15+` (either an existing PostgreSQL instance, or the built-in local PostgreSQL runner `npm run db:local` inside `backend/`)
 
-### 1. Backend Environment (`backend/.env`)
-
-Copy `backend/.env.example` to `backend/.env`:
-
-```env
-PORT=5000
-NODE_ENV=development
-CLIENT_URL=http://localhost:5173
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/vervecart?schema=public"
-JWT_SECRET="replace-with-a-strong-random-secret-key"
-JWT_EXPIRES_IN="7d"
-DEMO_ADMIN_EMAIL="admin@vervecart.com"
-DEMO_ADMIN_PASSWORD="AdminPassword123!"
-DEMO_CUSTOMER_EMAIL="alex@vervecart.com"
-DEMO_CUSTOMER_PASSWORD="CustomerPassword123!"
-```
-
 ---
 
 ## Installation, Database Migration & Startup
@@ -131,13 +114,6 @@ npm run dev
 Open **http://localhost:5173** in your browser.
 
 ---
-
-## Demo Accounts & Sample Coupons
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **Customer** | `alex@vervecart.com` | `CustomerPassword123!` |
-| **Admin** | `admin@vervecart.com` | `AdminPassword123!` |
 
 ### Active Promo Codes
 - `WELCOME15` — 15% off orders over $50 (up to $40 discount)
